@@ -1,0 +1,490 @@
+/* =====================================================
+   ABOUT.CSS  (about.html)
+   Is page ki poori CSS isi aik file mein hai.
+   Pehle common hissa (header, footer, buttons...),
+   phir is page ka apna hissa.
+   ===================================================== */
+
+
+/* #####################  COMMON HISSA  ##################### */
+
+
+/* ---------- Colors (variables) ---------- */
+:root {
+  --green: #b6ff1a;
+  --bg: #121212;
+  --card: #1d1d1d;
+}
+
+
+/* ---------- Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: #fff;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.green {
+  color: var(--green);
+}
+
+.center {
+  text-align: center;
+}
+
+
+/* ---------- Header & Footer ---------- */
+.header,
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px 40px;
+  background: #0a0a0a;
+}
+
+.footer p {
+  color: #bbb;
+  font-size: 14px;
+}
+
+
+/* ---------- Logo ---------- */
+.logo {
+  font-size: 26px;
+  font-weight: 900;
+  font-style: italic;
+}
+
+.logo span {
+  color: var(--green);
+}
+
+
+/* ---------- Navigation ---------- */
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a.active {
+  color: var(--green);
+  border-bottom: 2px solid var(--green);
+}
+
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: #000;
+  font-weight: bold;
+  padding: 12px 26px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: #d4ff66;
+}
+
+.btn.small {
+  padding: 8px 18px;
+  font-size: 14px;
+}
+
+.btn.full {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.btn.outline {
+  background: transparent;
+  color: #fff;
+  border: 2px solid var(--green);
+}
+
+.btn.outline:hover {
+  background: var(--green);
+  color: #000;
+}
+
+
+/* ---------- Headings ---------- */
+.title {
+  font-size: 40px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.title span {
+  color: var(--green);
+}
+
+.sec-title {
+  text-align: center;
+  font-size: 36px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+
+/* ---------- Hero (Home + About dono me) ---------- */
+.hero {
+  padding: 90px 40px;
+  background: linear-gradient(90deg, #000 40%, #1e2a05);
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-style: italic;
+  line-height: 1.1;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: var(--green);
+}
+
+.hero p {
+  margin-bottom: 25px;
+  font-size: 18px;
+}
+
+.text {
+  max-width: 500px;
+  font-size: 15px;
+}
+
+.tag-line {
+  display: inline-block;
+  color: var(--green);
+  border: 1px solid var(--green);
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.stats {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.stats div b {
+  display: block;
+  font-size: 34px;
+  color: var(--green);
+}
+
+.stats div span {
+  font-size: 14px;
+  color: #ccc;
+}
+
+
+/* ---------- Grids & Boxes ---------- */
+.grid3,
+.grid4 {
+  display: grid;
+  gap: 20px;
+  padding: 30px 40px;
+}
+
+.section .grid3,
+.section .grid4 {
+  padding: 30px 0;
+}
+
+.grid3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.box {
+  background: var(--card);
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  font-size: 30px;
+}
+
+.box p {
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+
+/* =====================================================
+   MOBILE (800px se chhoti screen)
+   ===================================================== */
+@media (max-width: 800px) {
+
+  .grid3,
+  .grid4 {
+    grid-template-columns: 1fr;
+  }
+
+  .header,
+  .footer {
+    padding: 15px 20px;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .sec-title {
+    font-size: 28px;
+  }
+
+  .banner {
+    padding: 70px 20px;
+  }
+
+  .banner .title {
+    font-size: 34px;
+  }
+
+  .cta {
+    padding: 50px 20px;
+  }
+}
+
+
+/* #####################  ABOUT PAGE KA APNA HISSA  ##################### */
+
+
+/* ---------- Screen 1: Full Hero ---------- */
+.about-hero {
+  min-height: calc(100vh - 70px);
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 50px;
+  align-items: center;
+  padding: 60px 40px;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, .9) 30%, rgba(10, 20, 0, .55) 100%),
+    url("images/about-bg.jpg") center/cover no-repeat;   /* <-- ABOUT PAGE KI PHOTO */
+  background-color: #0a0a0a;
+}
+
+
+/* ----- Left side ----- */
+.hero-left .title {
+  font-size: 62px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-left .text {
+  max-width: 560px;
+  font-size: 17px;
+  color: #e6e6e6;
+  margin-bottom: 28px;
+}
+
+
+/* ----- Right side box ----- */
+.hero-right {
+  background: rgba(20, 20, 20, .75);
+  border: 1px solid rgba(182, 255, 26, .35);
+  border-radius: 16px;
+  padding: 30px;
+  backdrop-filter: blur(6px);
+}
+
+.hero-right h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: var(--green);
+}
+
+.point {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  padding: 16px 0;
+  border-bottom: 1px solid #333;
+}
+
+.point:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.point .ic {
+  font-size: 28px;
+}
+
+.point h4 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.point p {
+  font-size: 14px;
+  color: #bbb;
+  line-height: 1.6;
+}
+
+
+/* ---------- Screen 2: Why Choose NEXFIT ---------- */
+.why {
+  background: #fff;
+  color: #111827;
+  text-align: center;
+  padding: 80px 40px;
+}
+
+.why h2 {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.why .sub {
+  max-width: 760px;
+  margin: 0 auto 50px;
+  color: #4b5563;
+  font-size: 18px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.why-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 35px 25px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .08);
+  transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+
+.why-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, .15);
+  border-color: var(--green);
+}
+
+.why-card .ico {
+  font-size: 42px;
+  margin-bottom: 18px;
+}
+
+.why-card h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+  color: #0a0a0a;
+}
+
+.why-card p {
+  font-size: 15px;
+  color: #4b5563;
+  line-height: 1.8;
+}
+
+
+/* ---------- Screen 3: Facilities ---------- */
+.light {
+  background: #f2f2f2;
+  color: #000;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.box.dark {
+  background: #fff;
+  color: #000;
+  border-color: #ddd;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+@media (min-width: 801px) and (max-width: 1100px) {
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+
+  .about-hero {
+    grid-template-columns: 1fr;
+    padding: 40px 20px;
+    gap: 30px;
+  }
+
+  .hero-left .title {
+    font-size: 40px;
+  }
+
+  .stats {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 800px) {
+
+  .why {
+    padding: 50px 20px;
+  }
+
+  .why h2 {
+    font-size: 30px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}

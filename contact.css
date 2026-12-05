@@ -1,0 +1,251 @@
+/* =====================================================
+   CONTACT.CSS  (contact.html)
+   Is page ki poori CSS isi aik file mein hai.
+   Pehle common hissa (header, footer, buttons...),
+   phir is page ka apna hissa.
+   ===================================================== */
+
+
+/* #####################  COMMON HISSA  ##################### */
+
+
+/* ---------- Colors (variables) ---------- */
+:root {
+  --green: #b6ff1a;
+  --bg: #121212;
+  --card: #1d1d1d;
+}
+
+
+/* ---------- Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: #fff;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.green {
+  color: var(--green);
+}
+
+.center {
+  text-align: center;
+}
+
+
+/* ---------- Header & Footer ---------- */
+.header,
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px 40px;
+  background: #0a0a0a;
+}
+
+.footer p {
+  color: #bbb;
+  font-size: 14px;
+}
+
+
+/* ---------- Logo ---------- */
+.logo {
+  font-size: 26px;
+  font-weight: 900;
+  font-style: italic;
+}
+
+.logo span {
+  color: var(--green);
+}
+
+
+/* ---------- Navigation ---------- */
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a.active {
+  color: var(--green);
+  border-bottom: 2px solid var(--green);
+}
+
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: #000;
+  font-weight: bold;
+  padding: 12px 26px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: #d4ff66;
+}
+
+.btn.small {
+  padding: 8px 18px;
+  font-size: 14px;
+}
+
+.btn.full {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.btn.outline {
+  background: transparent;
+  color: #fff;
+  border: 2px solid var(--green);
+}
+
+.btn.outline:hover {
+  background: var(--green);
+  color: #000;
+}
+
+
+/* ---------- Headings ---------- */
+.title {
+  font-size: 40px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.title span {
+  color: var(--green);
+}
+
+.sec-title {
+  text-align: center;
+  font-size: 36px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+
+/* ---------- Section ---------- */
+.section {
+  padding: 50px 40px;
+}
+
+
+/* =====================================================
+   MOBILE (800px se chhoti screen)
+   ===================================================== */
+@media (max-width: 800px) {
+
+  .grid3,
+  .grid4 {
+    grid-template-columns: 1fr;
+  }
+
+  .header,
+  .footer {
+    padding: 15px 20px;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .sec-title {
+    font-size: 28px;
+  }
+
+  .banner {
+    padding: 70px 20px;
+  }
+
+  .banner .title {
+    font-size: 34px;
+  }
+
+  .cta {
+    padding: 50px 20px;
+  }
+}
+
+
+/* #####################  CONTACT PAGE KA APNA HISSA  ##################### */
+
+
+/* ---------- Two column layout (form + info) ---------- */
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+
+/* ---------- Form ---------- */
+form input,
+form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background: #2a2a2a;
+  color: #fff;
+  border: 1px solid #444;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+
+/* ---------- Contact info boxes ---------- */
+.info p {
+  background: var(--card);
+  padding: 18px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border: 1px solid transparent;
+  transition: transform .3s, border-color .3s;
+}
+
+.info p:hover {
+  transform: translateX(6px);
+  border-color: var(--green);
+}
+
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+@media (max-width: 800px) {
+
+  .contact {
+    grid-template-columns: 1fr;
+  }
+}

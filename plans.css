@@ -1,0 +1,434 @@
+/* =====================================================
+   PLANS.CSS  (plans.html)
+   Is page ki poori CSS isi aik file mein hai.
+   Pehle common hissa (header, footer, buttons...),
+   phir is page ka apna hissa.
+   ===================================================== */
+
+
+/* #####################  COMMON HISSA  ##################### */
+
+
+/* ---------- Colors (variables) ---------- */
+:root {
+  --green: #b6ff1a;
+  --bg: #121212;
+  --card: #1d1d1d;
+}
+
+
+/* ---------- Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: #fff;
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.green {
+  color: var(--green);
+}
+
+.center {
+  text-align: center;
+}
+
+
+/* ---------- Header & Footer ---------- */
+.header,
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px 40px;
+  background: #0a0a0a;
+}
+
+.footer p {
+  color: #bbb;
+  font-size: 14px;
+}
+
+
+/* ---------- Logo ---------- */
+.logo {
+  font-size: 26px;
+  font-weight: 900;
+  font-style: italic;
+}
+
+.logo span {
+  color: var(--green);
+}
+
+
+/* ---------- Navigation ---------- */
+nav {
+  display: flex;
+  gap: 22px;
+}
+
+nav a.active {
+  color: var(--green);
+  border-bottom: 2px solid var(--green);
+}
+
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: #000;
+  font-weight: bold;
+  padding: 12px 26px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: #d4ff66;
+}
+
+.btn.small {
+  padding: 8px 18px;
+  font-size: 14px;
+}
+
+.btn.full {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin-top: 15px;
+}
+
+.btn.outline {
+  background: transparent;
+  color: #fff;
+  border: 2px solid var(--green);
+}
+
+.btn.outline:hover {
+  background: var(--green);
+  color: #000;
+}
+
+
+/* ---------- Headings ---------- */
+.title {
+  font-size: 40px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.title span {
+  color: var(--green);
+}
+
+.sec-title {
+  text-align: center;
+  font-size: 36px;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+
+/* ---------- Card (Plans, Classes, Trainers me use hota hai) ---------- */
+.card {
+  background: var(--card);
+  border: 2px solid #2c4a00;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+}
+
+
+/* ---------- Chhota note (Plans + Classes) ---------- */
+.plans-note {
+  margin-top: 50px;
+  color: #aaa;
+  font-size: 13px;
+}
+
+
+/* =====================================================
+   MOBILE (800px se chhoti screen)
+   ===================================================== */
+@media (max-width: 800px) {
+
+  .grid3,
+  .grid4 {
+    grid-template-columns: 1fr;
+  }
+
+  .header,
+  .footer {
+    padding: 15px 20px;
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 50px 20px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .sec-title {
+    font-size: 28px;
+  }
+
+  .banner {
+    padding: 70px 20px;
+  }
+
+  .banner .title {
+    font-size: 34px;
+  }
+
+  .cta {
+    padding: 50px 20px;
+  }
+}
+
+
+/* #####################  PLANS PAGE KA APNA HISSA  ##################### */
+
+
+/* ---------- Page background + heading ---------- */
+.plans-bg {
+  padding: 70px 40px 60px;
+  background:
+    linear-gradient(180deg, rgba(0, 0, 0, .88) 0%, rgba(10, 16, 0, .82) 100%),
+    url("images/plans-bg.jpg") center/cover fixed no-repeat;   /* <-- PLANS PAGE KI PHOTO */
+  background-color: #0a0a0a;
+}
+
+.plans-head {
+  max-width: 800px;
+  margin: 0 auto 35px;
+}
+
+.plans-head .title {
+  font-size: 48px;
+}
+
+.plans-sub {
+  color: #ddd;
+  font-size: 17px;
+}
+
+
+/* ---------- Discount strip ---------- */
+.discount-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  max-width: 1200px;
+  margin: 0 auto 60px;
+}
+
+.disc {
+  background: rgba(182, 255, 26, .12);
+  border: 1px dashed var(--green);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+.disc b {
+  display: block;
+  font-size: 18px;
+  color: var(--green);
+  margin-bottom: 4px;
+}
+
+.disc span {
+  font-size: 14px;
+  color: #ddd;
+}
+
+
+/* ---------- Plans grid (6 cards) ---------- */
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.plans-bg .card {
+  background: rgba(20, 20, 20, .9);
+  display: flex;
+  flex-direction: column;
+  transition: transform .3s, box-shadow .3s, border-color .3s;
+}
+
+.plans-bg .card:hover {
+  transform: translateY(-8px);
+  border-color: var(--green);
+  box-shadow: 0 18px 40px rgba(182, 255, 26, .18);
+}
+
+
+/* ---------- Single plan card ---------- */
+.plan {
+  position: relative;
+}
+
+.plan h3 {
+  font-size: 20px;
+}
+
+.plan-desc {
+  color: #bbb;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.plan ul {
+  list-style: none;
+  text-align: left;
+  line-height: 2;
+}
+
+.plans-bg .plan ul {
+  flex: 1;
+  margin-top: 8px;
+}
+
+.plans-bg .plan ul li {
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.plans-bg .plan ul li:last-child {
+  border-bottom: none;
+}
+
+
+/* ---------- Price ---------- */
+.price {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 12px 0;
+}
+
+.price small {
+  font-size: 16px;
+  color: #aaa;
+}
+
+.price .old {
+  font-size: 22px;
+  color: #888;
+  text-decoration: line-through;
+  margin-right: 4px;
+}
+
+
+/* ---------- Popular card ---------- */
+.popular {
+  border-color: var(--green);
+  transform: scale(1.05);
+}
+
+.plans-bg .popular {
+  transform: scale(1.05);
+}
+
+.plans-bg .popular:hover {
+  transform: scale(1.05) translateY(-8px);
+}
+
+
+/* ---------- Tags & badges ---------- */
+.tag {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--green);
+  color: #000;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 14px;
+  border-radius: 6px;
+}
+
+.tag.pink {
+  background: #ff5fa2;
+  color: #fff;
+}
+
+.tag.blue {
+  background: #3aa0ff;
+  color: #fff;
+}
+
+.off-badge {
+  display: inline-block;
+  background: var(--green);
+  color: #000;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+@media (max-width: 1000px) {
+
+  .plans-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .discount-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+
+  .plans-bg {
+    padding: 50px 20px 40px;
+  }
+
+  .plans-head .title {
+    font-size: 32px;
+  }
+
+  .plans-grid,
+  .discount-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .popular,
+  .plans-bg .popular,
+  .plans-bg .popular:hover {
+    transform: none;
+  }
+}
